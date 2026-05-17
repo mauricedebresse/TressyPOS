@@ -1,0 +1,30 @@
+END-USER LICENSE AGREEMENT (EULA) FOR SALONPRO ENTERPRISE
+
+IMPORTANT - READ CAREFULLY: This End-User License Agreement ("EULA") is a legal agreement between you (either an individual or a single entity) and AsanWebs for the software product identified above, which includes computer software and associated electronic documentation ("SOFTWARE PRODUCT").
+
+By installing, copying, or otherwise using the SOFTWARE PRODUCT, you agree to be bound by the terms of this EULA. If you do not agree to the terms of this EULA, do not install or use the SOFTWARE PRODUCT.
+
+1. GRANT OF LICENSE.
+AsanWebs grants you a non-exclusive, non-transferable license to install and use the SOFTWARE PRODUCT for your business operations.
+
+2. DESCRIPTION OF OTHER RIGHTS AND LIMITATIONS.
+- Prohibition on Reverse Engineering: You may not reverse engineer, decompile, crack, or disassemble the SOFTWARE PRODUCT. Any attempt to bypass the license verification system will result in immediate termination of services.
+- Distribution & Rental: You may not distribute, rent, lease, or lend registered copies of the SOFTWARE PRODUCT to any third parties without written permission from AsanWebs.
+- Copyright Notices: You must not remove or alter any copyright or branding notices on any copies of the SOFTWARE PRODUCT.
+
+3. DATA PRIVACY & CLOUD INTEGRATION (BYOD).
+This SOFTWARE PRODUCT utilizes a Bring-Your-Own-Database (BYOD) architecture. You are responsible for the security and management of your private Firebase/Cloud credentials. AsanWebs does not have access to your client database and shall not be held liable for any data loss, breaches, or mismanagement of your cloud storage.
+
+4. TERMINATION.
+Without prejudice to any other rights, AsanWebs may terminate this EULA and permanently block your access if you fail to comply with the terms and conditions. In such an event, you must destroy all copies of the SOFTWARE PRODUCT in your possession.
+
+5. COPYRIGHT & OWNERSHIP.
+All title, copyrights, and intellectual property rights in and to the SOFTWARE PRODUCT are owned exclusively by AsanWebs. The software is protected by international copyright laws and treaties.
+
+6. DISCLAIMER OF WARRANTIES.
+AsanWebs expressly disclaims any warranty for the SOFTWARE PRODUCT. The SOFTWARE PRODUCT is provided 'As Is' without any express or implied warranty of any kind, including but not limited to warranties of merchantability, non-infringement, or fitness for a particular purpose.
+
+===============================================
+Software Developed & Maintained By: AsanWebs
+Contact / Support: +92 314 4918120
+===============================================
