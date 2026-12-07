@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>tressypos</id>
+    <version>1.1.45</version>
+    <packageSourceUrl>https://github.com/mauricedebresse/TressyPOS/tree/main/chocolatey/tressypos</packageSourceUrl>
+    <owners>AsanWebs</owners>
+    <title>TressyPOS</title>
+    <authors>AsanWebs</authors>
+    <projectUrl>https://tressypos.com</projectUrl>
+    <iconUrl>https://tressypos.com/images/tressy-logo.png</iconUrl>
+    <copyright>Copyright (c) 2026 AsanWebs</copyright>
+    <licenseUrl>https://tressypos.com/terms</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://tressypos.com/faq</docsUrl>
+    <bugTrackerUrl>https://tressypos.com/contact</bugTrackerUrl>
+    <releaseNotes>https://github.com/mauricedebresse/TressyPOS/releases/tag/v1.1.45</releaseNotes>
+    <tags>tressypos salon barbershop spa pos point-of-sale accounting payroll billing</tags>
+    <summary>Salon POS with built-in accounting, payroll, inventory and Day Close.</summary>
+    <description><![CDATA[TressyPOS is point-of-sale and accounting software made for beauty salons, barbershops and spas. It handles the front desk and the books in one place, so the owner does not need a separate accounting program.
+
+## Features
+- Bill services and products; cash, card, bank transfer or split payments
+- Discounts, loyalty points, printed or sent receipts
+- Bookings and appointments, client history and balance due
+- Double-entry ledger: Chart of Accounts, Trial Balance, Profit & Loss, Balance Sheet, Day Book
+- Daily Day Close that matches the cash drawer with the books
+- Staff attendance, commissions, advances, loans and payroll with payslips
+- Stock for retail products and salon supplies; multi-branch support
+
+## Notes
+- An internet connection and a TressyPOS account are needed.
+- New salons get a 30-day free trial; after that a monthly, 6-month or yearly plan is required.
+- The package installs the app for all users (`/S /allusers`).
+]]></description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
