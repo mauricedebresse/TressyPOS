@@ -3,7 +3,7 @@
   <metadata>
     <id>tressypos</id>
     <version>1.1.45</version>
-    <packageSourceUrl>https://github.com/mauricedebresse/TressyPOS/tree/main/chocolatey/tressypos</packageSourceUrl>
+    <packageSourceUrl>https://github.com/mauricedebresse/TressyPOS/tree/chocolatey/chocolatey/tressypos</packageSourceUrl>
     <owners>AsanWebs</owners>
     <title>TressyPOS</title>
     <authors>AsanWebs</authors>
